@@ -102,3 +102,54 @@ Sum = 30
 - Concepts: Variables, data types, input/output functions and arithmetic operators.
 - Time Complexity: O(1)
 - Space Complexity: O(1)
+
+
+---
+
+## Program 3 - Simple Interest
+
+### Aim
+To write a C program to calculate simple interest.
+
+### Formula
+SI = (P × R × T) / 100
+
+Where:
+- P = Principal Amount
+- R = Rate of Interest
+- T = Time in Years
+
+### Algorithm
+1. Start.
+2. Include the stdio.h header file.
+3. Declare principal, rate, time and interest as float variables.
+4. Read principal amount, rate and time from the user.
+5. Calculate interest using the simple interest formula.
+6. Display the calculated simple interest.
+7. Return 0.
+8. Stop.
+
+### Sample Input
+```text
+1000
+5
+2
+```
+
+### Sample Output
+```text
+Enter Principal Amount: 1000
+Enter Rate of Interest: 5
+Enter Time (in years): 2
+Simple Interest = 100.00
+```
+
+### Program Analysis
+- Header file: stdio.h
+- Functions used: printf(), scanf()
+- Input: Principal, rate and time.
+- Process: Calculate simple interest using the formula.
+- Output: Simple interest.
+- Concepts: Variables, float data type, input/output functions and arithmetic operators.
+- Time Complexity: O(1)
+- Space Complexity: O(1)

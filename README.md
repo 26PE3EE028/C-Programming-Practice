@@ -1,155 +1,63 @@
+# C Programming Fundamentals
 
-# C Programming Practice
+A collection of beginner-to-intermediate C programs covering basic syntax, control flow, mathematical computations, arrays, strings, and pointers.
 
-This repository contains C programming exercises with their
-aims, algorithms, source code, sample inputs, outputs and analysis.
+## 📂 Repository Contents
 
-## Program 1 - Hello World
-
-### Aim
-To write a C program to print Hello, World! on the screen.
-
-### Algorithm
-1. Start.
-2. Include the stdio.h header file.
-3. Begin the main() function.
-4. Display "Hello, World!" using printf().
-5. Return 0.
-6. Stop.
-
-### Source Code
-```c
-#include <stdio.h>
-
-int main()
-{
-    printf("Hello, World!");
-
-    return 0;
-}
-```
-
-### Sample Input
-No input required.
-
-### Sample Output
-```text
-Hello, World!
-```
-
-### Program Analysis
-- Header file: stdio.h
-- Function used: printf()
-- Input: None
-- Output: Hello, World!
-- Concept: Basic C structure and output function.
-- Time Complexity: O(1)
-- Space Complexity: O(1)
+| # | File Name | Description |
+| :--- | :--- | :--- |
+| 1 | `hello_world.c` | Prints a standard "Hello, World!" message to verify compiler setup. |
+| 2 | `addition_of_two_numbers.c` | Takes two numbers as input and calculates their sum. |
+| 3 | `data_type_inspector.c` | Displays the memory sizes (`sizeof`) and value ranges of standard C data types. |
+| 4 | `simple_interest.c` | Computes simple interest based on principal amount, rate of interest, and time period. |
+| 5 | `even_odd.c` | Checks whether a given integer is even or odd. |
+| 6 | `largest_number.c` | Compares multiple input numbers to determine the largest value. |
+| 7 | `character_classifier.c` | Classifies an input character as an alphabet (uppercase/lowercase), digit, or special symbol. |
+| 8 | `factorial.c` | Calculates the factorial ($n!$) of a non-negative integer. |
+| 9 | `gcd_lcm_calculator.c` | Finds the Greatest Common Divisor (GCD) and Least Common Multiple (LCM) of two integers. |
+| 10 | `harmonic_series_sum.c` | Computes the sum of a harmonic series ($1 + 1/2 + 1/3 + \dots + 1/n$) up to $n$ terms. |
+| 11 | `coordinate_distance.c` | Calculates the Euclidean distance between two points $(x_1, y_1)$ and $(x_2, y_2)$ in a 2D plane. |
+| 12 | `geometry_area_calculator.c` | Calculates the area of common geometric shapes (such as circles, rectangles, and triangles). |
+| 13 | `matrix_transpose.c` | Reads a 2D matrix and outputs its transpose by swapping rows and columns. |
+| 14 | `palindrome_checker.c` | Checks whether a given string or number reads the same forward and backward. |
+| 15 | `text_analyzer.c` | Analyzes a string to count characters, vowels, consonants, digits, spaces, or words. |
+| 16 | `pointer_swap_demo.c` | Demonstrates call-by-reference by swapping two variables using pointers. |
 
 ---
 
-## Program 2 - Addition of Two Numbers
+## 🚀 Getting Started
 
-### Aim
-To write a C program to add two integer numbers.
+### Prerequisites
+You need a C compiler such as **GCC** (GNU Compiler Collection) installed on your system.
 
-### Algorithm
-1. Start.
-2. Include the stdio.h header file.
-3. Declare three integer variables a, b and sum.
-4. Read two numbers from the user.
-5. Calculate sum = a + b.
-6. Display the sum using printf().
-7. Return 0.
-8. Stop.
+* **Linux (Ubuntu/Debian):** `sudo apt update && sudo apt install build-essential`
+* **macOS:** `xcode-select --install`
+* **Windows:** Install [MinGW-w64](https://mingw-w64.org) or use WSL.
 
-### Source Code
-```c
-#include <stdio.h>
+### Compilation & Execution
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com<your-username>/<your-repo-name>.git
+   cd <your-repo-name>
+   ```
 
-int main()
-{
-    int a, b, sum;
+2. **Compile a program:**
+   *(Note: Use the `-lm` flag for programs using `<math.h>`, such as `coordinate_distance.c` or `geometry_area_calculator.c`.)*
+   ```bash
+   gcc filename.c -o output -lm
+   ```
 
-    printf("Enter two numbers: ");
-    scanf("%d %d", &a, &b);
-
-    sum = a + b;
-
-    printf("Sum = %d", sum);
-
-    return 0;
-}
-```
-
-### Sample Input
-```text
-10 20
-```
-
-### Sample Output
-```text
-Enter two numbers: 10 20
-Sum = 30
-```
-
-### Program Analysis
-- Header file: stdio.h
-- Functions used: printf(), scanf()
-- Input: Two integer numbers.
-- Process: Addition using the + operator.
-- Output: Sum of two numbers.
-- Concepts: Variables, data types, input/output functions and arithmetic operators.
-- Time Complexity: O(1)
-- Space Complexity: O(1)
-
+3. **Run the executable:**
+   * **Linux/macOS:**
+     ```bash
+     ./output
+     ```
+   * **Windows:**
+     ```cmd
+     output.exe
+     ```
 
 ---
 
-## Program 3 - Simple Interest
-
-### Aim
-To write a C program to calculate simple interest.
-
-### Formula
-SI = (P × R × T) / 100
-
-Where:
-- P = Principal Amount
-- R = Rate of Interest
-- T = Time in Years
-
-### Algorithm
-1. Start.
-2. Include the stdio.h header file.
-3. Declare principal, rate, time and interest as float variables.
-4. Read principal amount, rate and time from the user.
-5. Calculate interest using the simple interest formula.
-6. Display the calculated simple interest.
-7. Return 0.
-8. Stop.
-
-### Sample Input
-```text
-1000
-5
-2
-```
-
-### Sample Output
-```text
-Enter Principal Amount: 1000
-Enter Rate of Interest: 5
-Enter Time (in years): 2
-Simple Interest = 100.00
-```
-
-### Program Analysis
-- Header file: stdio.h
-- Functions used: printf(), scanf()
-- Input: Principal, rate and time.
-- Process: Calculate simple interest using the formula.
-- Output: Simple interest.
-- Concepts: Variables, float data type, input/output functions and arithmetic operators.
-- Time Complexity: O(1)
-- Space Complexity: O(1)
+## 🤝 Contributing
+Contributions, bug fixes, and code optimizations are welcome! Feel free to open an issue or submit a pull request.
